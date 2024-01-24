@@ -1,3 +1,10 @@
+Step-down converter
+-------------------
+
+The flow chamber access latch is designed to snugly fit the Mateksys buck converter.
+
+![Step down converter mounting](https://github.com/nevermore3d/StealthMax/assets/2123767/b2c74e4a-674f-4dc6-912d-29e4675c40ee)
+
 Sensor stack
 ------------
 
