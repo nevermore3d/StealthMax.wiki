@@ -5,4 +5,9 @@ Both BME and SGP sensors share the same I<sup>2</sup>C bus, so they can be solde
 
 _**Note**_: This is not they fit in StealthMax S version. Don't solder them onto each other if you are building a StealthMax S.
 
-![BME/SGP sensor stack in holder](https://github.com/nevermore3d/StealthMax/assets/2123767/de74f6b9-d011-4017-b694-7f7c88193b34)
+| Soldering                  |  Mounting onto holder |
+| -------------------------  | --------------------- |
+![BME/SGP sensor stack](https://github.com/nevermore3d/StealthMax/assets/2123767/6371e356-df6e-4c3f-845b-83a34f7b5d3e)  |  ![BME/SGP sensor stack in holder](https://github.com/nevermore3d/StealthMax/assets/2123767/de74f6b9-d011-4017-b694-7f7c88193b34)
+
+
+
