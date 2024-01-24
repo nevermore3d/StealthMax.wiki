@@ -1,3 +1,10 @@
+Access Latch
+------------
+
+The access latch has a space intended for one heat insert so that a bolt can be used to unclip it from the outside, to access the electronics inside.
+
+![access latch heat insert](https://github.com/nevermore3d/StealthMax/assets/2123767/6c961eb2-dc72-49c1-aafc-7eb2ef3e54b1)
+
 Step-down converter
 -------------------
 
