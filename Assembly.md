@@ -1,3 +1,12 @@
+Compression Latches
+-------------------
+
+Snapping the compression latches can be done with two bolts like shown in the video below:
+
+
+https://github.com/nevermore3d/StealthMax/assets/2123767/52b57d86-6936-414f-a734-31cc9617dabe
+
+
 Access Latch
 ------------
 
@@ -24,4 +33,7 @@ _**Note**_: This is not they fit in StealthMax S version. Don't solder them onto
 ![BME/SGP sensor stack](https://github.com/nevermore3d/StealthMax/assets/2123767/6371e356-df6e-4c3f-845b-83a34f7b5d3e)  |  ![BME/SGP sensor stack in holder](https://github.com/nevermore3d/StealthMax/assets/2123767/de74f6b9-d011-4017-b694-7f7c88193b34)
 
 
+Lid
+---
 
+![Applying Glue to secure the Foam Cord](https://github.com/nevermore3d/StealthMax/assets/2123767/96759919-6079-46d8-835f-96ddcce324eb)
