@@ -8,8 +8,8 @@ General Settings
 | Layer height | `0.2mm` | |
 | Line width   | `0.4-0.45mm` |
 | Supports     | No | No supports are needed. The flow chamber, main chamber and the lid have their own supports in the model. You should use those and disable supports in your slicer. |
-| Walls | `3` | Usually enough for non-moving parts. |
-| Infill | `15%` | Usually enough for non-moving parts. |
+| Walls | `3` | Usually sufficient for all non-moving parts. |
+| Infill | `15%` | Usually sufficient for all non-moving parts. |
 
 Lid
 ---
