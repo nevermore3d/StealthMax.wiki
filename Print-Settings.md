@@ -29,6 +29,9 @@ Print the compression latches vertically so that the compression force is in the
 | Setting | Value | Description |
 | ------- | ----- | ----------- |
 | Walls   | `6-7` | Compression latches are put under a lot of stress and require extra walls. |
+| Gap fill [SS]   | **OFF** | Makes them easier to break apart |
+| Bridge type [SS]   | **Layer Height** | Makes them easier to break apart |
+
 
 Filter Basket
 -------------
