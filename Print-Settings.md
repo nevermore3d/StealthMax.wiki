@@ -11,6 +11,19 @@ General Settings
 | Walls | `3` | Usually sufficient for all non-moving parts. |
 | Infill | `15%` | Usually sufficient for all non-moving parts. |
 
+Main Chamber
+---
+The Main Chamber is the biggest piece, and also the most warp prone! Especially in pure ABS filament. If printing close to the edge of your magnetic bed (ie a regular Stealthmax on a 300x300mm bed, or a Stealthmax S on a 250x250 bed) expect the bed to warp instead if print adhesion is good.
+* Heated bed: Hotter than usual. If you usually print @100C, go 105 or 110C.
+* Clean the build surface before the print so theres no residues. 
+* If regular ABS - or uncertain of adhesion in general - consider gluestick for extra ABS adhesion.
+* Tape or clamp the spring steel so it cant warp with the print if the Main Chamber is closer than 50mm to the edge of the bed.
+* Consider a brim (note: the Main chamber has been known to dislodge from a single layer 12mm brim, leaving the brim adhered to the surface).
+* Consider lowering z height for added adhesion - elephants feet can be trimmed - and compensate by a bit (0.1-0.15) of first layer horizontal offset.
+
+The Main Chamber was prototyped in a low-warp ABS+ type filament, with regular voron print settings, with none of the above precautions - so its not as impossible as it sounds, but if your material is known to warp do take every precaution. And if you get slight warp its nothing a bit of RTV silicone cant fix in the printed seal between the flow and main chambers.
+
+
 Lid
 ---
 
