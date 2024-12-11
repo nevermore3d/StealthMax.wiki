@@ -38,13 +38,12 @@ Print the compression latches vertically so that the compression force is in the
 
 ![Compression latches print direction](https://github.com/nevermore3d/StealthMax/assets/2123767/d7ac27e8-6c30-4c7d-83ca-3edf4020f5ca)
 
-
-| Setting | Value | Description |
-| ------- | ----- | ----------- |
-| Walls   | `6-7` | Compression latches are put under a lot of stress and require extra walls. |
-| Gap fill [SS]   | **OFF** | Makes them easier to break apart |
-| Bridge type [SS]   | **Layer Height** | Makes them easier to break apart | Wall Printing Order  |  **Outer Walls First** | Support bridges needs walls printed
-
+| Setting             | Value                 | Description                                           |
+|---------------------|-----------------------|-------------------------------------------------------|
+| Walls               | `6-7`                 | Compression latches are put under a lot of stress and require extra walls. |
+| Gap fill [SS]       | **OFF**               | Makes them easier to break apart                     |
+| Bridge type [SS]    | **Layer Height**      | Makes them easier to break apart                     |
+| Wall Printing Order | **Outer Walls First** | Support bridges need walls printed first             |
 
 Filter Basket
 -------------
