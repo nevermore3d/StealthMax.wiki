@@ -44,6 +44,7 @@ Print the compression latches vertically so that the compression force is in the
 | Gap fill [SS]       | **OFF**               | Makes them easier to break apart                     |
 | Bridge type [SS]    | **Layer Height**      | Makes them easier to break apart                     |
 | Wall Printing Order | **Outer Walls First** | Support bridges need walls printed first             |
+| Thick Bridges[PS] | **OFF** | Thick bridges tries to fill in the built-in gaps             |
 
 Filter Basket
 -------------
