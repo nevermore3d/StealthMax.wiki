@@ -11,6 +11,8 @@ General Settings
 | Walls | `3` | Usually sufficient for all non-moving parts. |
 | Infill | `15%` | Usually sufficient for all non-moving parts. |
 
+**no shrinkage compensation**
+
 Main Chamber
 ---
 The Main Chamber is the biggest piece, and also the most warp prone! Especially in pure ABS filament. If printing close to the edge of your magnetic bed (ie a regular Stealthmax on a 300x300mm bed, or a Stealthmax S on a 250x250 bed) expect the bed to warp instead if print adhesion is good.
