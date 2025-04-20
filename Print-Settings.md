@@ -52,6 +52,6 @@ Filter Basket
 -------------
 
 When printing the filter basket be mindful of how the overhangs are planned. Check how your sliced intends to build them and check for mid-air overhangs. Double crosses over an overhang in rapid succession as shown below may heat the lower layer above its glass transition temperature and result in sag.
-Turning **off** "Precise Wall" (normaly off by default) has made the fine bridges of the basket slice better.
+<BR><br>Turning **off** "Precise Wall" (normaly off by default) has made the fine bridges of the basket slice better.
 
 ![Double line on overhang in the Filter Basket](https://github.com/nevermore3d/StealthMax/assets/2123767/c1d9a916-8daa-4218-bdc1-9cdab6c4d2fa)
